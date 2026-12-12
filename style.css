@@ -1,0 +1,1155 @@
+
+/* TYPE STYLES */
+
+body {
+	font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+	background-color: #F2F2F2;
+	color: #797979;
+}
+
+h1 {
+	font-family: "Aboreto", serif;
+	font-size: 48px;
+	font-weight: 400;
+	line-height: 120%;
+}
+
+h2 {
+	font-size: 40px;
+	font-weight: 700;
+}
+
+h3 {
+	font-size: 24px;
+	font-weight: 500;
+}
+
+p {
+	line-height: 140%;
+}
+
+
+/* TEXT ALIGNMENT */
+
+.u-text-center {
+	text-align: center;
+}
+
+.u-text-right {
+	text-align: right;
+}
+
+
+/* BUTTON STYLES */
+
+.button {
+	display: inline-block;
+	background-color: #D9D9D9;
+	color: #494949;
+	padding: 18px 24px;
+	border-radius: 10px;
+	font-size: 16px;
+	text-decoration: none;
+}
+
+
+/* NAVIGATION */
+.hamburger-col {
+	display: none;
+}
+
+.mobile-menu {
+	display: none;
+}
+
+.hamburger {
+	background: none;
+	border: none;
+	cursor: pointer;
+}
+
+.menu-icon {
+	width: 32px;
+}
+
+.closed-icon {
+	width: 32px;
+	display: none;
+}
+
+
+.nav {
+	background-color: #F2F2F2;
+	padding: 24px 0;
+}
+
+.nav .container{
+	width: 96%;
+	max-width:none;
+}
+
+.logo{
+	font-size: 36px ;
+	font-weight: 700;
+	line-height: 120%;
+	color: #797979;
+	text-decoration: none;
+}
+
+.nav-menu {
+	list-style-type: none;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 32px;
+	padding: 0;
+	margin: 0;
+	font-size: 20px;
+}
+
+.nav-menu a{
+	color: #797979;
+	text-decoration: none;
+}
+
+.nav-menu .active {
+	color: #494949;
+	font-weight: 700;
+}
+
+
+
+
+/* HERO SECTION */
+
+.hero {
+	background-image: url(Images/home.jpg);
+	background-size: cover;
+	background-position: center;
+	padding: 150px 0;
+	color: #FFFFFF;
+}
+
+.hero h1{
+	margin: 0 0 12px;
+}
+
+
+
+.hero p {
+	margin: 0 0 12px;
+	font-size: 24px;
+}
+
+.hero-link {
+	color: #FFFFFF;
+	font-size: 20px;
+	font-weight:700;
+	text-decoration: none;
+}
+
+
+/* WHAT WE OFFER */
+
+.what-we-offer {
+	background-color: #F2F2F2;
+	padding: 84px 0 40px;
+}
+
+.offer-img {
+	width: 100%;
+	aspect-ratio: 4 / 3;
+	object-fit: cover;
+	border-radius: 20px;
+	display: block;
+}
+
+.what-we-offer h3 {
+	font-size: 24px;
+	margin: 18px 0 6px;
+}
+
+.what-we-offer p {
+	font-size: 16px;
+	line-height: 150%;
+	margin: 0 0 8px;
+}
+
+.text-link {
+	color: #797979;
+	font-size: 14px;
+	text-decoration: none;
+}
+
+.studio-row {
+	margin:0;
+}
+
+.studio-row .col {
+	padding: 0 6px;
+}
+
+.studio-row .col:first-child {
+	padding-left: 0;
+}
+
+.studio-row .col:last-child {
+	padding-right: 0;
+}
+
+
+.studio-img {
+	width: 100%;
+	height: 300px;
+	object-fit: cover;
+	display: block;
+}
+
+.studio p{
+	font-size: 20px;
+	line-height:140%;
+	margin:50px 0 0;
+}
+
+/* VISIT OUR STUDIO */
+
+.visit-studio {
+	background-color: #F2F2F2;
+	padding: 50px 0 84px;
+}
+
+.studio-divider {
+	width: 200px;
+	border: none;
+	border-top: 2px solid #797979;
+	margin:0 auto 40px;
+}
+
+.visit-studio h2 {
+	font-size: 40px;
+	margin: 0 0 12px;
+}
+
+.visit-studio p{
+	font-size: 20px;
+	line-height:140%;
+	margin:0 0 6px;
+}
+
+/* FOOTER */
+
+.footer {
+	background-color: #D9D9D9;
+	color: #494949;
+	padding: 40px 0;
+}
+
+.footer .container {
+	width: 96%;
+	max-width: none;
+}
+
+.footer h3 {
+	font-size: 20px;
+	font-weight: 500;
+	margin: 0 0 4px;
+}
+
+.footer p {
+	font-size: 20px;
+	line-height: 130%;
+	margin: 0;
+}
+
+.social-icons {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 24px;
+	margin-top: 20px;
+}
+
+.social-icons img {
+	width: 28px;
+	height: 28px;
+	object-fit: contain;
+}
+
+
+
+
+
+/* -------- CLASSES PAGE --------- */
+
+/* CLASSES INTRODUCTION */
+
+.classes-intro {
+	padding: 40px 0 0;
+}
+
+.classes-intro-img{
+	width: 600px;
+	height: auto;
+	margin-bottom: -20px;
+}
+
+.classes-intro h1 {
+	margin:0 0 24px;
+}
+
+.classes-intro p {
+	font-size: 20px;
+	line-height: 130%;
+	margin: 0 0 40px;
+}
+
+.classes-divider {
+	width: 100%;
+	border: none;
+	border-top: 2px solid #797979;
+	margin: 0 auto;
+}
+
+
+
+/* EXPLORE OUR CLASSES */
+
+.explore-classes {
+	padding: 24px 0 0;
+}
+
+.explore-classes .container{
+	width: 96%;
+	max-width: none;
+}
+
+.explore-classes .row{
+	margin: 0 -12px;
+}
+
+
+.explore-classes .col {
+	padding: 0 12px;
+}
+
+.explore-classes h2 {
+	font-size: 36px;
+	margin: 0 0 60px;
+}
+
+.explore-classes .offer-img{
+	aspect-ratio: 19/20;
+}
+
+.explore-classes h3 {
+	font-size: 24px;
+	margin: 10px 0 4px;
+}
+
+
+.explore-classes p{
+	font-size: 16px;
+	line-height: 140%;
+	margin: 0;
+
+}
+
+
+
+
+
+
+/* STAY UPDATED SECTION */
+
+
+
+.stay-updated {
+	padding: 72px 0 88px;
+}
+
+.stay-updated .container {
+	width: 96%;
+	max-width: none;
+}
+
+
+
+.newsletter {
+	background-image: linear-gradient(
+		rgba(0, 0, 0, 0.35),
+		rgba(0, 0, 0, 0.85)
+	), url(Images/class5.jpg);
+
+	background-size: cover;
+	background-position: center;
+	border-radius: 20px;
+	color: #FFFFFF;
+	padding: 140px 20px 120px;
+}
+
+
+
+.newsletter-link {
+	color: #FFFFFF;
+	font-size: 36px;
+	font-weight: 500;
+	text-decoration: none;
+}
+
+
+
+
+/* WORKSHOPS PAGE */
+
+
+/* WORKSHOPS INTRODUCTION */
+
+
+.workshops-intro {
+	padding: 10px 0 0;
+}
+
+.workshops-intro h1 {
+	font-size: 56px;
+	margin: 0 0 12px;
+}
+
+.workshops-intro p{
+	font-size: 20px;
+	line-height: 130%;
+	margin:0;
+}
+
+.workshops-intro-img {
+	width: 800px;
+	max-width: 100%;
+	height: auto;
+	margin-top: -140px;
+	margin-bottom: -60px;
+}
+
+.workshops-divider {
+	width: 550px;
+	max-width: 100%;
+	border: none;
+	border-top: 2px solid #797979;
+	margin: 0 auto;
+}
+
+
+
+/* WORKSHOPS INTRODUCTION */
+
+.our-workshops {
+	padding: 30px 0 0;
+}
+
+
+.our-workshops .container {
+	width: 96%;
+	max-width: none;
+}
+
+
+.our-workshops .row {
+	margin: 0 -6px;
+}
+
+.our-workshops .col {
+	padding: 0 6px;
+}
+
+.our-workshops h2 {
+	margin: 0 0 12px;
+}
+
+.our-workshops p {
+	font-size: 24px;
+	margin: 0 0 20px;
+}
+
+
+/* WORKSHOPS CARDS */
+
+.workshop-card {
+	background-size: cover;
+	background-position: center;
+	border-radius: 20px;
+	color: #FFFFFF;
+	height: 360px;
+	padding: 24px;
+	box-sizing: border-box;
+
+	display: flex;
+	flex-direction: column;
+	justify-content: flex-end;
+}
+
+.pottery-workshop {
+	background-image: linear-gradient(
+		rgba(0, 0, 0, 0.1),
+		rgba(0, 0, 0, 0.85)
+	), url(Images/workshop2.jpg);
+}
+
+.special-events {
+	background-image: linear-gradient(
+		rgba(0, 0, 0, 0.1),
+		rgba(0, 0, 0, 0.85)
+	), url(Images/workshop3.jpg);
+}
+
+
+.workshop-card h3 {
+	font-size: 36px;
+	font-weight: 500;
+	margin: 0 0 6px;
+}
+
+.workshop-card p {
+	font-size: 16px;
+	line-height: 140%;
+	margin: 0 0 8px;
+}
+
+.workshop-link {
+	color: #FFFFFF;
+	font-size: 20px;
+	font-weight: 500;
+	text-decoration: none;
+}
+
+
+/* FIRING SERVICES SECTION */
+
+.firing-services {
+	padding: 12px 0 0;
+}
+
+.firing-services .container {
+	width: 96%;
+	max-width: none;
+}
+
+.firing-services .row {
+	margin: 0 -6px;
+}
+
+.firing-services .col {
+	padding: 0 6px;
+}
+
+.firing-card {
+	background-image: linear-gradient(
+		rgba(0, 0, 0, 0.15),
+		rgba(0, 0, 0, 0.85)
+	), url(Images/workshop4.jpg);
+
+	background-size: cover;
+	background-position: center;
+	border-radius: 20px;
+	color: #FFFFFF;
+	height: 540px;
+	padding: 24px 24px 50px;
+	box-sizing: border-box;
+
+	display: flex;
+	flex-direction: column;
+	justify-content: flex-end;
+}
+
+.firing-card h3 {
+	font-size: 36px;
+	font-weight: 500;
+	margin: 0 0 16px;
+}
+
+.firing-card p {
+	font-size: 16px;
+	line-height: 140%;
+	margin: 0 0 16px;
+}
+
+/* HAVE QUESTIONS SECTION */
+
+.workshop-questions {
+	padding: 40px 0 50px;
+}
+
+.workshop-questions h2 {
+	margin: 0 0 12px;
+}
+
+.workshop-questions p {
+	font-size: 20px;
+	line-height: 130%;
+	margin: 0 0 6px;
+}
+
+
+
+
+/* ABOUT PAGE */
+
+
+/* ABOUT INTRODUCTION */
+
+.about-intro {
+	padding: 10px 0 0;
+}
+
+.about-intro h1 {
+	font-size: 56px;
+	margin: 0 0 12px;
+}
+
+.about-intro p {
+	font-size: 20px;
+	line-height: 130%;
+	margin: 0;
+}
+
+.about-intro-img{
+	width:500px;
+	max-width: 100%;
+	height: auto;
+	margin-top: 20px;
+	margin-bottom: 20px;
+}
+
+.about-divider {
+	width: 550px;
+	max-width: 100%;
+	border: none;
+	border-top: 2px solid #797979;
+	margin: 0 auto;
+}
+
+
+
+
+/* ABOUT INTRODUCTION */
+
+
+.our-story {
+	padding: 30px 0 40px;
+}
+
+.our-story h2 {
+	margin: 0 0 12px;
+}
+
+.our-story p{
+	font-size: 24px;
+	line-height: 130%;
+	margin: 0;
+}
+
+
+/* OUR STUDIO SECTION */
+
+.our-studio {
+	padding: 32px 0 40px;
+}
+
+
+.our-studio h2 {
+	margin: 0 0 32px;
+}
+
+.about-studio-row {
+	margin: 0;
+}
+
+.about-studio-row .col {
+	padding: 0 12px;
+}
+
+.about-studio-row .col:first-child{
+	padding-left: 0;
+}
+
+
+.about-studio-row .col:last-child {
+	padding-right: 0;
+}
+
+
+.about-studio-img {
+	width: 100%;
+	height: 330px;
+	object-fit: cover;
+	border-radius: 20px;
+	display: block;
+}
+
+
+.about-studio-main {
+	width: 100%;
+	height: 420px;
+	object-fit: cover;
+	border-radius: 20px;
+	display: block;
+}
+
+.our-studio p {
+	font-size: 24px;
+	line-height: 130%;
+	margin: 20px 0 0;
+}
+
+/* STUDIO INFORMATION & POLICIES */
+
+.studio-policies {
+	padding: 20px 0 30px;
+}
+
+.studio-policies .container {
+	width: 96%;
+	max-width: none;
+}
+
+.studio-policies h2 {
+	margin: 0 0 12px;
+}
+
+.studio-policies p {
+	font-size: 20px;
+	line-height: 130%;
+	margin: 0 0 6px;
+}
+
+
+
+/* GET IN TOUCH SECTION */
+
+.get-in-touch {
+	padding: 30px 0 50px;
+}
+
+.get-in-touch h2 {
+	font-size: 20px;
+	margin: 0 0 6px;
+}
+
+
+.get-in-touch p{
+	font-size: 20px;
+	line-height: 130%;
+	margin: 0 0 6px;
+}
+
+
+
+/* ------------------- */
+/* ----- MOBILE ------ */
+/* ------------------- */
+
+@media screen and (max-width: 478px) {
+
+	h1 {
+		font-size: 32px;
+	}
+
+	h2 {
+		font-size: 28px;
+	}
+
+	h3 {
+		font-size: 20px;
+	}
+
+	p {
+		font-size: 16px;
+	}
+
+	.section {
+		padding: 40px 0;
+	}
+
+	.u-sm-none {
+		display: none;
+	}
+
+	.logo {
+		font-size: 24px;
+	}
+
+		.hamburger-col {
+		display: block;
+	}
+
+	.hamburger {
+		display: block;
+		margin-left: auto;
+	}
+
+	.mobile-menu {
+		padding: 24px 0;
+	}
+
+	.mobile-menu ul {
+		list-style: none;
+		padding: 0;
+		margin: 0;
+	}
+
+	.mobile-menu li {
+		margin-bottom: 20px;
+	}
+
+	.mobile-menu li a {
+		color: #797979;
+		font-size: 20px;
+		text-decoration: none;
+	}
+
+	.mobile-menu.is-open {
+		display: block;
+	}
+
+	.hamburger.is-open .menu-icon {
+		display: none;
+	}
+
+	.hamburger.is-open .closed-icon {
+		display: block;
+	}
+
+	/* HOME PAGE - MOBILE */
+
+	.hero {
+		padding: 80px 0;
+	}
+
+	.hero p {
+		font-size: 18px;
+	}
+
+	.hero-link {
+		font-size: 16px;
+	}
+
+	.what-we-offer {
+		padding: 40px 0 20px;
+	}
+
+	.what-we-offer .col {
+		margin-bottom: 32px;
+	}
+
+	.what-we-offer h3 {
+		font-size: 20px;
+	}
+
+	.offer-img {
+		border-radius: 12px;
+	}
+
+	.studio-row .col {
+		padding: 0;
+		margin-bottom: 8px;
+	}
+
+	.studio-img {
+		height: 220px;
+	}
+
+	.studio p {
+		font-size: 16px;
+		margin: 24px 0 0;
+	}
+
+	.visit-studio {
+		padding: 32px 0 40px;
+	}
+
+	.visit-studio h2 {
+		font-size: 28px;
+	}
+
+	.visit-studio p {
+		font-size: 16px;
+	}
+
+	.studio-divider {
+		width: 120px;
+		margin-bottom: 24px;
+	}
+
+
+	/* CLASSES PAGE - MOBILE */
+	.classes-intro {
+		padding: 20px 0 0;
+	}
+
+	.classes-intro-img {
+		width: 100%;
+		height: auto;
+		margin-bottom: 0;
+	}
+
+	.classes-intro h1 {
+		margin: 0 0 12px;
+	}
+
+	.classes-intro p {
+		font-size: 16px;
+		margin: 0 0 24px;
+	}
+
+	.classes-divider {
+		width: 150px;
+	}
+
+	.explore-classes {
+		padding: 24px 0 0;
+	}
+
+	.explore-classes .container {
+		width: 88%;
+	}
+
+	.explore-classes h2 {
+		font-size: 28px;
+		margin: 0 0 24px;
+	}
+
+	.explore-classes .col {
+		margin-bottom: 32px;
+	}
+
+	.explore-classes h3 {
+		font-size: 20px;
+	}
+
+	.stay-updated {
+		padding: 20px 0 40px;
+	}
+
+	.stay-updated .container {
+		width: 88%;
+	}
+
+	.newsletter {
+		padding: 60px 16px;
+		border-radius: 12px;
+	}
+
+	.newsletter-link {
+		font-size: 20px;
+	}
+
+	/* WORKSHOPS PAGE - MOBILE */
+
+	.workshops-intro {
+		padding: 20px 0 0;
+	}
+
+	.workshops-intro h1 {
+		font-size: 32px;
+	}
+
+	.workshops-intro p {
+		font-size: 16px;
+	}
+
+	.workshops-intro-img {
+		width: 100%;
+		height: auto;
+		margin-top: 0;
+		margin-bottom: 0;
+	}
+
+	.workshops-divider {
+		width: 150px;
+	}
+
+	.our-workshops {
+		padding: 24px 0 0;
+	}
+
+	.our-workshops .container {
+		width: 88%;
+	}
+
+	.our-workshops p {
+		font-size: 16px;
+	}
+
+	.our-workshops .col {
+		margin-bottom: 12px;
+	}
+
+	.workshop-card {
+		height: 300px;
+		padding: 20px;
+		border-radius: 12px;
+	}
+
+	.workshop-card h3 {
+		font-size: 24px;
+	}
+
+	.workshop-link {
+		font-size: 16px;
+	}
+
+	.firing-services {
+		padding: 0;
+	}
+
+	.firing-services .container {
+		width: 88%;
+	}
+
+	.firing-card {
+		height: auto;
+		min-height: 400px;
+		padding: 20px;
+		border-radius: 12px;
+	}
+
+	.firing-card h3 {
+		font-size: 24px;
+	}
+
+	.workshop-questions {
+		padding: 32px 0 40px;
+	}
+
+	.workshop-questions p {
+		font-size: 16px;
+	}
+
+
+	/* ABOUT PAGE - MOBILE */
+
+	.about-intro {
+		padding: 20px 0 0;
+	}
+
+	.about-intro h1 {
+		font-size: 32px;
+	}
+
+	.about-intro p {
+		font-size: 16px;
+	}
+
+	.about-intro-img {
+		width: 100%;
+		height: auto;
+		margin-top: 0;
+		margin-bottom: 10px;
+	}
+
+	.about-divider {
+		width: 150px;
+	}
+
+	.our-story {
+		padding: 24px 0;
+	}
+
+	.our-story p {
+		font-size: 16px;
+	}
+
+	.our-studio {
+		padding: 24px 0;
+	}
+
+	.our-studio h2 {
+		margin: 0 0 20px;
+	}
+
+	.about-studio-row .col {
+		padding: 0;
+		margin-bottom: 12px;
+	}
+
+	.about-studio-img {
+		height: 250px;
+		border-radius: 12px;
+	}
+
+	.about-studio-main {
+		height: 300px;
+		border-radius: 12px;
+	}
+
+	.our-studio p {
+		font-size: 16px;
+		margin: 12px 0 0;
+	}
+
+	.studio-policies {
+		padding: 20px 0;
+	}
+
+	.studio-policies .container {
+		width: 88%;
+	}
+
+	.studio-policies p {
+		font-size: 16px;
+	}
+
+	.get-in-touch {
+		padding: 24px 0 40px;
+	}
+
+	.get-in-touch h2 {
+		font-size: 28px;
+	}
+
+	.get-in-touch p {
+		font-size: 16px;
+	}
+
+
+	/* FOOTER - MOBILE */
+
+	.footer {
+		padding: 32px 0;
+	}
+
+	.footer .container {
+		width: 88%;
+	}
+
+	.footer .col {
+		text-align: center;
+		margin-bottom: 24px;
+	}
+
+	.footer .col:last-child {
+		margin-bottom: 0;
+	}
+
+	.footer h3 {
+		font-size: 20px;
+		margin-bottom: 8px;
+	}
+
+	.footer p {
+		font-size: 16px;
+	}
+
+	.social-icons {
+		margin-top: 12px;
+	}
+
+	.social-icons img {
+		width: 24px;
+		height: 24px;
+	}
+
+}
+
+
+
+
+
+
